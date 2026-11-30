@@ -1,0 +1,140 @@
+:root {
+  --st-brand-950:#04261c;
+  --st-brand-900:#073527;
+  --st-brand-800:#0a4532;
+  --st-brand-700:#0f5a40;
+  --st-brand-600:#17794f;
+  --st-brand-500:#279c69;
+  --st-brand-400:#57bf90;
+  --st-brand-100:#ddf3e7;
+  --st-brand-50:#f0faf4;
+  --st-brand-shadow:rgba(15, 90, 64, .4);
+  --st-brand-focus:rgba(39, 156, 105, .16);
+  --st-brand-dot:rgba(15, 90, 64, .14);
+  --st-brand-pale-text:#d8ece2;
+  --color-brand:var(--st-brand-600);
+  --color-brand-hover:var(--st-brand-700);
+  --color-pine-green:var(--st-brand-600);
+  --color-acid-green:var(--st-brand-600);
+  --color-magenta-pop:var(--st-brand-600);
+  --st-coral-500:#ef655a;
+  --st-coral-400:#f47a6f;
+  --st-coral-100:#fde9e5;
+  --st-amber-400:#f3ac3d;
+  --st-ink-900:#12211a;
+  --st-ink-800:#1d2f26;
+  --st-ink-700:#2b3a32;
+  --st-ink-600:#4b5a52;
+  --st-ink-400:#7d8a83;
+  --st-line:#e4eae6;
+  --st-line-strong:#d2dcd6;
+  --st-surface:#ffffff;
+  --st-surface-2:#fbfdfc;
+  --st-bg:#f5f8f6;
+  --st-cream:#f7f1e6;
+  --st-cream-2:#efe6d6;
+  --st-success:#279c69;
+  --st-danger:#d9534f;
+  --st-warning:#f3ac3d;
+  --st-info:#3b82c4;
+
+  --ad-primary:var(--st-brand-600);
+  --ad-primary-600:var(--st-brand-700);
+  --ad-bg:var(--st-bg);
+  --ad-surface:#ffffff;
+  --ad-ink-900:var(--st-ink-900);
+  --ad-ink-600:var(--st-ink-600);
+  --ad-line:var(--st-line);
+  --ad-success:var(--st-brand-500);
+  --ad-warning:var(--st-amber-400);
+  --ad-danger:var(--st-danger);
+  --ad-info:var(--st-info);
+  --ad-chart-2:var(--st-brand-400);
+
+  --font-store:'Be Vietnam Pro','Plus Jakarta Sans','Segoe UI',Arial,sans-serif;
+  --font-display:'Be Vietnam Pro','Plus Jakarta Sans',Georgia,serif;
+  --font-admin:'Be Vietnam Pro','Plus Jakarta Sans','Segoe UI',Arial,sans-serif;
+
+  --sp-1:4px;
+  --sp-2:8px;
+  --sp-3:12px;
+  --sp-4:16px;
+  --sp-5:24px;
+  --sp-6:32px;
+  --sp-7:48px;
+  --sp-8:64px;
+
+  --radius-sm:8px;
+  --radius-md:12px;
+  --radius-lg:16px;
+  --radius-xl:22px;
+  --radius-2xl:28px;
+
+  --st-shadow-card:0 1px 2px rgba(9,38,26,.04),0 12px 32px -16px rgba(9,38,26,.16);
+  --st-shadow-hover:0 2px 4px rgba(9,38,26,.05),0 28px 56px -24px rgba(9,38,26,.28);
+  --st-shadow-float:0 24px 60px -28px rgba(5,34,23,.45);
+  --shadow-card:var(--st-shadow-card);
+  --shadow-pop:var(--st-shadow-hover);
+  --shadow-admin:0 1px 2px rgba(24,36,51,.05);
+
+  --st-ease:cubic-bezier(.22,.7,.24,1);
+  --st-ease-out:cubic-bezier(.16,1,.3,1);
+  --st-dur:.45s;
+
+  --content-width:1280px;
+}
+
+:root[data-brand-custom="true"] {
+  --st-brand-950: color-mix(in srgb, var(--st-brand-custom-color) 16%, #000);
+  --st-brand-900: color-mix(in srgb, var(--st-brand-custom-color) 28%, #000);
+  --st-brand-800: color-mix(in srgb, var(--st-brand-custom-color) 42%, #000);
+  --st-brand-700: color-mix(in srgb, var(--st-brand-custom-color) 62%, #000);
+  --st-brand-600: var(--st-brand-custom-color);
+  --st-brand-500: color-mix(in srgb, var(--st-brand-custom-color) 78%, #fff);
+  --st-brand-400: color-mix(in srgb, var(--st-brand-custom-color) 56%, #fff);
+  --st-brand-100: color-mix(in srgb, var(--st-brand-custom-color) 16%, #fff);
+  --st-brand-50: color-mix(in srgb, var(--st-brand-custom-color) 7%, #fff);
+  --st-brand-shadow: color-mix(in srgb, var(--st-brand-900) 55%, transparent);
+  --st-brand-focus: color-mix(in srgb, var(--st-brand-500) 16%, transparent);
+  --st-brand-dot: color-mix(in srgb, var(--st-brand-600) 14%, transparent);
+  --st-brand-pale-text: color-mix(in srgb, var(--st-brand-100) 88%, #fff);
+  --st-bg: color-mix(in srgb, var(--st-brand-custom-color) 2%, #f8faf8);
+  --color-brand:var(--st-brand-600);
+  --color-brand-hover:var(--st-brand-700);
+  --color-pine-green:var(--st-brand-600);
+  --color-acid-green:var(--st-brand-600);
+  --color-magenta-pop:var(--st-brand-600);
+}
+
+body.storefront {
+  background:
+    radial-gradient(70rem 34rem at 88% -12%, var(--st-brand-50) 0%, transparent 62%),
+    radial-gradient(52rem 32rem at -8% 2%, #fbf4e8 0%, transparent 58%),
+    var(--st-bg);
+  color: var(--st-ink-900);
+  font-family: var(--font-store);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body.admin {
+  --admin-bg:var(--ad-bg);
+  --admin-panel:var(--ad-surface);
+  --admin-panel-soft:#f8fafc;
+  --admin-text:var(--ad-ink-900);
+  --admin-text-muted:var(--ad-ink-600);
+  --admin-text-soft:#8290a0;
+  --admin-border:var(--ad-line);
+  --admin-border-soft:#edf1f5;
+  --admin-hover:#f5f8fb;
+  --admin-input:#fff;
+  --admin-row:var(--ad-ink-900);
+  --admin-chart-grid:#e9eef4;
+  --admin-accent-text:var(--ad-primary);
+  background:var(--ad-bg);
+  color:var(--ad-ink-900);
+  font-family:var(--font-admin);
+  color-scheme:light;
+}

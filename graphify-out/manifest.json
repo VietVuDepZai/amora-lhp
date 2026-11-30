@@ -1,0 +1,218 @@
+{
+  "admin.js": {
+    "mtime": 1795443368.6551516,
+    "seen": 1795443409.6259637,
+    "ast_hash": "14b289d2cbe834aaeba64654d5fa3d86",
+    "semantic_hash": ""
+  },
+  "app.js": {
+    "mtime": 1795443368.6511517,
+    "seen": 1795443409.6259696,
+    "ast_hash": "e22c071a4ff7742fd314ee5af863f257",
+    "semantic_hash": ""
+  },
+  "backend/lib/session.js": {
+    "mtime": 1794976830.2563145,
+    "seen": 1794996973.5047407,
+    "ast_hash": "b6ad893ce3da3309c883fa671be18d01",
+    "semantic_hash": "b6ad893ce3da3309c883fa671be18d01"
+  },
+  "backend/lib/store.js": {
+    "mtime": 1795065518.6561854,
+    "seen": 1795442644.2711813,
+    "ast_hash": "3c6156cad717513fdb965fb1790a7aef",
+    "semantic_hash": ""
+  },
+  "backend/lib/supabase.js": {
+    "mtime": 1795341440.2917304,
+    "seen": 1795442644.2711828,
+    "ast_hash": "dec4c467ec55b8aedbf4c095296f84a0",
+    "semantic_hash": ""
+  },
+  "backend/middleware/auth.js": {
+    "mtime": 1795322891.8335636,
+    "seen": 1795442644.2711844,
+    "ast_hash": "f69ffa5a4845051c06465546b0ece0e0",
+    "semantic_hash": ""
+  },
+  "backend/routes/auth.js": {
+    "mtime": 1795341459.7987587,
+    "seen": 1795442644.2711854,
+    "ast_hash": "9a6d8608c6d94c3735853734adf8fc27",
+    "semantic_hash": ""
+  },
+  "backend/routes/customers.js": {
+    "mtime": 1794979263.736305,
+    "seen": 1794996973.5047407,
+    "ast_hash": "42e368e24309fae07c8539730e967a9b",
+    "semantic_hash": "42e368e24309fae07c8539730e967a9b"
+  },
+  "backend/routes/orders.js": {
+    "mtime": 1795339271.3979197,
+    "seen": 1795442644.27122,
+    "ast_hash": "6e7832b526d0bd3d37b00e797f2519f1",
+    "semantic_hash": ""
+  },
+  "backend/routes/products.js": {
+    "mtime": 1794999128.3872833,
+    "seen": 1795442644.2712212,
+    "ast_hash": "0a10c42018110ee7f40ecb8c733f4ebc",
+    "semantic_hash": ""
+  },
+  "backend/routes/reports.js": {
+    "mtime": 1794995741.4335246,
+    "seen": 1794996973.5047407,
+    "ast_hash": "2fceb21dd8f691ba2cb242741ed24126",
+    "semantic_hash": "2fceb21dd8f691ba2cb242741ed24126"
+  },
+  "backend/routes/transactions.js": {
+    "mtime": 1794999131.1387918,
+    "seen": 1795442644.2712498,
+    "ast_hash": "400a6a7bda3d993272017d46508e2c40",
+    "semantic_hash": ""
+  },
+  "backend/supabase/schema.sql": {
+    "mtime": 1794979357.96437,
+    "seen": 1794996973.5047407,
+    "ast_hash": "",
+    "semantic_hash": ""
+  },
+  "backend/supabase/seed.sql": {
+    "mtime": 1794994386.4411848,
+    "seen": 1794996973.5047407,
+    "ast_hash": "",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1794978389.0873377,
+    "seen": 1794996973.5047407,
+    "ast_hash": "03915ca187a880fa8390c27c7ee13b1a",
+    "semantic_hash": "03915ca187a880fa8390c27c7ee13b1a"
+  },
+  "server.js": {
+    "mtime": 1795322891.8345635,
+    "seen": 1795442644.2712765,
+    "ast_hash": "f4ae791738b8e87c054349a8c298fffd",
+    "semantic_hash": ""
+  },
+  "DESIGN.md": {
+    "mtime": 1795009186.3985696,
+    "seen": 1795442644.2712827,
+    "ast_hash": "256140528c42c93db96b6f1a283482ee",
+    "semantic_hash": ""
+  },
+  "admin.html": {
+    "mtime": 1795443053.7926962,
+    "seen": 1795443409.6265423,
+    "ast_hash": "97e02e23a2bb0453c6df94faca840397",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1795443053.7906964,
+    "seen": 1795443409.6265666,
+    "ast_hash": "84665d09d54c4e6b186d18ed4c7a528c",
+    "semantic_hash": ""
+  },
+  "backend/lib/order-validation.js": {
+    "mtime": 1795339271.3959196,
+    "seen": 1795442644.2711334,
+    "ast_hash": "2cbc6febd679e4fc15963be221e15976",
+    "semantic_hash": ""
+  },
+  "backend/lib/realtime.js": {
+    "mtime": 1795322891.8265636,
+    "seen": 1795442644.2711353,
+    "ast_hash": "93d73cccae48fb3a64b45aadbc06f196",
+    "semantic_hash": ""
+  },
+  "backend/routes/categories.js": {
+    "mtime": 1795065553.115662,
+    "seen": 1795442644.2711866,
+    "ast_hash": "dc2810060c8d7dda67425e05bc6e09b0",
+    "semantic_hash": ""
+  },
+  "backend/routes/config.js": {
+    "mtime": 1795339229.563787,
+    "seen": 1795442644.2711885,
+    "ast_hash": "77ab507ec3f4f26de7afbe05544c0cc5",
+    "semantic_hash": ""
+  },
+  "backend/routes/settings.js": {
+    "mtime": 1795322964.2626626,
+    "seen": 1795442644.271248,
+    "ast_hash": "b9f8e45268c0d82217a241b3495eaea0",
+    "semantic_hash": ""
+  },
+  "backend/routes/uploads.js": {
+    "mtime": 1795322964.2646625,
+    "seen": 1795442644.271251,
+    "ast_hash": "5d6124f8bbb023bd90cde6f5e6e6b359",
+    "semantic_hash": ""
+  },
+  "backend/test/order-validation.test.js": {
+    "mtime": 1795339271.3989196,
+    "seen": 1795442644.2712522,
+    "ast_hash": "486125b4a9fc4697d0033ad394195000",
+    "semantic_hash": ""
+  },
+  "site.js": {
+    "mtime": 1795443053.7936964,
+    "seen": 1795443409.6264436,
+    "ast_hash": "35e61433793e095ab828bc300a930f30",
+    "semantic_hash": ""
+  },
+  "vercel.json": {
+    "mtime": 1795323065.376763,
+    "seen": 1795442644.271279,
+    "ast_hash": "feb18cb6df8de38c6a66aa4700d45010",
+    "semantic_hash": ""
+  },
+  ".github/copilot-instructions.md": {
+    "mtime": 1795017755.4091594,
+    "seen": 1795442644.27128,
+    "ast_hash": "1fdf09804f3b87a5fa83bd8e1b7939a9",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1795442638.1372137,
+    "seen": 1795442644.2712812,
+    "ast_hash": "e8af537c62a4f74375d0a45129419aca",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795002713.22631,
+    "seen": 1795442644.2712839,
+    "ast_hash": "010f0df6d7f28190e677210e6eadca13",
+    "semantic_hash": ""
+  },
+  "backend/supabase/FEATURE_SETUP.md": {
+    "mtime": 1795339229.5647871,
+    "seen": 1795442644.2712865,
+    "ast_hash": "88cf099eec023839a33fb8c6d901ab99",
+    "semantic_hash": ""
+  },
+  "pending.md": {
+    "mtime": 1795057080.8977108,
+    "seen": 1795442644.2712889,
+    "ast_hash": "8ae3464125460aba2b44c8e8702227d5",
+    "semantic_hash": ""
+  },
+  "tieu-chi-website-dep.md": {
+    "mtime": 1795019314.009851,
+    "seen": 1795442644.27129,
+    "ast_hash": "522b88ff68cd3213af8fdfb93da8febe",
+    "semantic_hash": ""
+  },
+  "tomorrow.md": {
+    "mtime": 1795021373.3656254,
+    "seen": 1795442644.271291,
+    "ast_hash": "492711cb8348138fd1afd0fe556ac942",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1794978389.1502855,
+    "seen": 1795442644.2712922,
+    "ast_hash": "d308f60bd702d36909a9d2fd97a5d4c8",
+    "semantic_hash": ""
+  }
+}

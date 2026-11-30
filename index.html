@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3b2e">
+  <meta name="description" content="Zenvora — khám phá sản phẩm cho cuộc sống mỗi ngày." data-brand-description>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:title" content="Zenvora" data-brand-title>
+  <meta property="og:description" content="Khám phá những sản phẩm được chọn lọc trong danh mục Zenvora."
+    data-brand-description>
+  <title>Zenvora</title>
+  <link rel="icon" id="brandIcon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="storefront.css">
+  <script src="site.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+
+<body class="storefront">
+  <div class="app-loader" id="appLoader" role="status" aria-live="polite">
+    <span class="app-loader__spinner" aria-hidden="true"></span>
+    <span>Đang tải cửa hàng…</span>
+  </div>
+  <header class="store-header">
+    <div class="store-container store-header__main">
+      <a class="store-brand" href="#/" aria-label="Zenvora, trang chủ" data-brand-aria="home"><span
+          class="store-brand__icon" data-brand-logo><svg viewBox="0 0 36 36" aria-hidden="true">
+            <path d="M27.5 7.5C17 7.5 9 12 9 21.5c0 4.3 2.8 7 6.8 7 9.4 0 11.7-11.6 11.7-21Z" />
+            <path d="M8 29c3.8-6.8 8.7-11.2 15.8-15" />
+          </svg></span><strong data-brand-name>Zenvora</strong></a>
+      <label class="store-search" for="globalSearch"><input id="globalSearch" type="search"
+          placeholder="Tìm sản phẩm, thương hiệu…" aria-label="Tìm sản phẩm"><button type="button" aria-label="Tìm kiếm"
+          data-search-submit><svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8" />
+            <path d="m16 16 5 5" />
+          </svg></button></label>
+      <div class="store-header-actions"><button class="store-menu-button" id="storeMenuButton" type="button"
+          aria-expanded="false" aria-controls="storeNav" aria-label="Mở menu điều hướng">&#9776;</button><button
+          class="store-action store-account" id="loginButton" type="button" hidden aria-label="Tài khoản"><svg
+            viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c0-4 3-7 8-7s8 3 8 7" />
+          </svg><span><b data-account-label>Đăng nhập</b><small data-account-sub>Tài
+              khoản</small></span></button><button class="store-action store-wishlist" id="wishlistButton" type="button"
+          aria-label="Danh sách yêu thích"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.8 2.6Z" />
+          </svg><span>Yêu thích</span></button><button class="store-action store-cart" id="cartButton" type="button"
+          aria-label="Mở giỏ hàng"><span class="store-cart__icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h7.4a2 2 0 0 0 1.9-1.4L21 8H6" />
+              <circle cx="10" cy="20" r="1" />
+              <circle cx="18" cy="20" r="1" />
+            </svg><b class="cart-badge is-hidden" id="cartBadge">0</b></span><span>Giỏ hàng</span></button></div>
+    </div>
+    <nav class="store-nav" id="storeNav">
+      <div class="store-container store-nav__inner"><a class="is-current" href="#/">Trang chủ</a><button type="button"
+          data-home-category="Combo">Combo</button><button type="button" data-home-badge="New">Hàng mới</button><a
+          href="#/products">Tất cả sản phẩm</a><a href="#/products">Danh mục</a></div>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <footer class="store-footer">
+    <div class="store-container store-footer__bottom">
+      <span>© 2026 <span data-brand-name>Zenvora</span>. Bảo lưu mọi quyền.</span>
+      <nav class="store-footer__socials" data-social-container hidden aria-label="Theo dõi chúng tôi">
+        <a data-social-link="facebook" hidden target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a data-social-link="instagram" hidden target="_blank" rel="noopener noreferrer">Instagram</a>
+      </nav>
+      <span class="credit">Author • <a href="https://www.kaggle.com/noahkun" target="_blank"
+        rel="noopener noreferrer">trviet</a></span>
+    </div>
+  </footer>
+  <aside class="cookie-banner" id="cookieBanner" aria-label="Lưu lựa chọn">
+    <div><strong>Lưu lựa chọn</strong>
+      <p>Giỏ hàng và lựa chọn của bạn được lưu trên thiết bị này.</p>
+    </div><button class="cookie-banner__close" id="dismissCookies" type="button" aria-label="Đóng">×</button>
+  </aside>
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="modalRoot" role="dialog" aria-modal="true"></div>
+  </div>
+</body>
+
+</html>
